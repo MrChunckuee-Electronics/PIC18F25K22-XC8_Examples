@@ -1,3 +1,6 @@
 [submodule "mplabx-xc8-pic18f25k22_lcd-nokia5110"]
 	path = mplabx-xc8-pic18f25k22_lcd-nokia5110
 	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_lcd-nokia5110.git
+[submodule "mplabx-xc8-pic18f25k22_lcd16x2-control"]
+	path = mplabx-xc8-pic18f25k22_lcd16x2-control
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_lcd16x2-control.git
