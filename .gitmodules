@@ -4,3 +4,6 @@
 [submodule "mplabx-xc8-pic18f25k22_lcd16x2-control"]
 	path = mplabx-xc8-pic18f25k22_lcd16x2-control
 	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_lcd16x2-control.git
+[submodule "mplabx-xc8-pic18f25k22_nrf24l01-basic-test"]
+	path = mplabx-xc8-pic18f25k22_nrf24l01-basic-test
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_nrf24l01-basic-test.git
