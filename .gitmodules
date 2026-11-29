@@ -7,3 +7,21 @@
 [submodule "mplabx-xc8-pic18f25k22_nrf24l01-basic-test"]
 	path = mplabx-xc8-pic18f25k22_nrf24l01-basic-test
 	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_nrf24l01-basic-test.git
+[submodule "mplabx-xc8-pic18f25k22_matrix8x8-control"]
+	path = mplabx-xc8-pic18f25k22_matrix8x8-control
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_matrix8x8-control.git
+[submodule "mplabx-xc8-pic18f25k22_led-blinker-tmr0-interrupt"]
+	path = mplabx-xc8-pic18f25k22_led-blinker-tmr0-interrupt
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_led-blinker-tmr0-interrupt.git
+[submodule "mplabx-xc8-pic18f25k22_control-rgb-leds-software-pwm"]
+	path = mplabx-xc8-pic18f25k22_control-rgb-leds-software-pwm
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_control-rgb-leds-software-pwm.git
+[submodule "mplabx-mcc-xc8-pic18f25k22_tmr0-interrupt"]
+	path = mplabx-mcc-xc8-pic18f25k22_tmr0-interrupt
+	url = https://github.com/MrChunckuee-Electronics/mplabx-mcc-xc8-pic18f25k22_tmr0-interrupt.git
+[submodule "mplabx-xc8-pic18f25k22_control-oled-ssd1306"]
+	path = mplabx-xc8-pic18f25k22_control-oled-ssd1306
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_control-oled-ssd1306.git
+[submodule "mplabx-xc8-pic18f25k22_control-big7segments-display-74hc595-driver"]
+	path = mplabx-xc8-pic18f25k22_control-big7segments-display-74hc595-driver
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_control-big7segments-display-74hc595-driver.git
