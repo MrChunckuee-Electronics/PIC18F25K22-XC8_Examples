@@ -25,3 +25,39 @@
 [submodule "mplabx-xc8-pic18f25k22_control-big7segments-display-74hc595-driver"]
 	path = mplabx-xc8-pic18f25k22_control-big7segments-display-74hc595-driver
 	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_control-big7segments-display-74hc595-driver.git
+[submodule "mplabx-xc8-pic18f25k22_pca9685-pwm-ctrl-servo"]
+	path = mplabx-xc8-pic18f25k22_pca9685-pwm-ctrl-servo
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_pca9685-pwm-ctrl-servo.git
+[submodule "mplabx-xc8-pic18f25k22_eeprom-internal-read-write"]
+	path = mplabx-xc8-pic18f25k22_eeprom-internal-read-write
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_eeprom-internal-read-write.git
+[submodule "mplabx-xc8-pic18f25k22_lcd-custom-symbol"]
+	path = mplabx-xc8-pic18f25k22_lcd-custom-symbol
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_lcd-custom-symbol.git
+[submodule "mplabx-xc8-pic18f25k22_lcd-big-digits"]
+	path = mplabx-xc8-pic18f25k22_lcd-big-digits
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_lcd-big-digits.git
+[submodule "mplabx-xc8-pic18f25k22_uart1-basic"]
+	path = mplabx-xc8-pic18f25k22_uart1-basic
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_uart1-basic.git
+[submodule "mplabx-xc8-pic18f25k22_uart1-interrupt"]
+	path = mplabx-xc8-pic18f25k22_uart1-interrupt
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_uart1-interrupt.git
+[submodule "mplabx-xc8-pic18f25k22_dht22-sensor-lcd16x2"]
+	path = mplabx-xc8-pic18f25k22_dht22-sensor-lcd16x2
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_dht22-sensor-lcd16x2.git
+[submodule "mplabx-xc8-pic18f25k22_fscbt896-bluetooth-dht22"]
+	path = mplabx-xc8-pic18f25k22_fscbt896-bluetooth-dht22
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_fscbt896-bluetooth-dht22.git
+[submodule "mplabx-xc8-pic18f25k22_dht22-bluetooth-python-excel"]
+	path = mplabx-xc8-pic18f25k22_dht22-bluetooth-python-excel
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_dht22-bluetooth-python-excel.git
+[submodule "mplabx-xc8-pic18f25k22_lcd-nokia5110-update"]
+	path = mplabx-xc8-pic18f25k22_lcd-nokia5110-update
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_lcd-nokia5110-update.git
+[submodule "mplabx-xc8-pic18f25k22_rtclib-bq32000-test"]
+	path = mplabx-xc8-pic18f25k22_rtclib-bq32000-test
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_rtclib-bq32000-test.git
+[submodule "mplabx-xc8-pic18f25k22_eeprom-24cw1280-test"]
+	path = mplabx-xc8-pic18f25k22_eeprom-24cw1280-test
+	url = https://github.com/MrChunckuee-Electronics/mplabx-xc8-pic18f25k22_eeprom-24cw1280-test.git
